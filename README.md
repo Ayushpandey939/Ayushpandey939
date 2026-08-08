@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Ayush Pandey<br><br>🎓 B.Tech CSE (3nd Year) student at GLA University, Mathura<br>💻 Aspiring Software Development Engineer (SDE)<br><br>📚 Focused on strengthening problem-solving skills and core computer science fundamentals<br><br>🌱 Interested in:<br><br>Java & Object-Oriented Programming<br><br>Data Structures & Algorithms<br><br>Backend / Software Development<br><br>🎯 Goal: To become a skilled SDE and work on impactful, real-world software projects
+👋 Hi, I'm Ayush Pandey<br><br>🎓 B.Tech CSE (3rd Year) student at GLA University, Mathura<br>💻 Aspiring Software Development Engineer (SDE)<br><br>📚 Focused on strengthening problem-solving skills and core computer science fundamentals<br><br>🌱 Interested in:<br><br>Java & Object-Oriented Programming<br><br>Data Structures & Algorithms<br><br>Backend / Software Development<br><br>🎯 Goal: To become a skilled SDE and work on impactful, real-world software projects
 
 
 ## 🌐 Socials:
